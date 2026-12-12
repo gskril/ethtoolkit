@@ -30,7 +30,6 @@
     "typescript": "^5.4.5"
   },
   "resolutions": {
-    "**/viem/ws": "^8.23.1",
     "**/engine.io-client/ws": "^8.23.1",
     "postcss": "^8.5.34",
     "uuid": "^11.1.1",
